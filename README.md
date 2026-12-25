@@ -4,6 +4,11 @@ I made this Pong game in Python using Pygame on Ubuntu using WSL2. I was bored, 
 
 ## Controls
 In solo mode :
+
   Up arrow and Down arrow
+  
 In multiplayer mode :
-  Z and S for player 1 (left), Up arrow and Down arrow for player 2 (right)
+
+  Z and S for player 1 (left) 
+  
+  Up arrow and Down arrow for player 2 (right)
